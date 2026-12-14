@@ -1,4 +1,4 @@
-package io.practice;
+package io.practice.utils;
 
 public class ReverseLetter {
 
